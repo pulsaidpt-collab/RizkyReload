@@ -1,0 +1,8 @@
+MENAMBAH PEMBELI BARU
+1. Salin folder ini.
+2. config.js            : ganti nama.
+3. manifest.webmanifest : ganti "name" dan "short_name" (nama di layar HP).
+4. Logo (jika ada)      : timpa icon-192.png, icon-512.png, apple-touch-icon.png.
+5. Upload semua file ke domain pembeli.
+
+Saat ada perbaikan aplikasi, cukup timpa index.html (dan tema-2027.js).
